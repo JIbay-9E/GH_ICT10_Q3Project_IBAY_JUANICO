@@ -1,0 +1,17 @@
+/* Reusable navigation styles */
+:root{--nav-bg:#1f2937;--nav-fg:#ffffff;--accent:#4f46e5}
+.site-nav{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--nav-bg);color:var(--nav-fg)}
+.site-nav .brand a{color:var(--nav-fg);text-decoration:none;font-weight:700;font-size:1.05rem}
+.site-nav .nav-links{display:flex;gap:12px}
+.site-nav .nav-links a{color:var(--nav-fg);text-decoration:none;padding:8px 10px;border-radius:6px}
+.site-nav .nav-links a:hover{background:rgba(255,255,255,0.05)}
+.nav-toggle{display:none;background:transparent;border:0;color:var(--nav-fg);cursor:pointer}
+.nav-toggle .hamburger{display:block;width:22px;height:2px;background:var(--nav-fg);position:relative}
+.nav-toggle .hamburger::before,.nav-toggle .hamburger::after{content:"";position:absolute;left:0;width:22px;height:2px;background:var(--nav-fg)}
+.nav-toggle .hamburger::before{top:-6px}.nav-toggle .hamburger::after{top:6px}
+@media(max-width:700px){
+  .site-nav{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .site-nav .nav-links{width:100%;display:none;flex-direction:column;margin-top:8px}
+  .site-nav.open .nav-links{display:flex}
+}
